@@ -1,0 +1,85 @@
+{
+  "aggregated_transaction": {
+    "raw_rows": 3594,
+    "clean_rows": 3594,
+    "raw_nulls": 0,
+    "raw_duplicates": 0,
+    "index_column_removed": true,
+    "states": 36,
+    "years": "2018-2022",
+    "periods": 20,
+    "issues": [
+      "none"
+    ]
+  },
+  "aggregated_user": {
+    "raw_rows": 6732,
+    "clean_rows": 6732,
+    "raw_nulls": 0,
+    "raw_duplicates": 0,
+    "index_column_removed": true,
+    "states": 36,
+    "years": "2018-2022",
+    "periods": 17,
+    "issues": [
+      "none"
+    ]
+  },
+  "map_transaction": {
+    "raw_rows": 14636,
+    "clean_rows": 14636,
+    "raw_nulls": 0,
+    "raw_duplicates": 0,
+    "index_column_removed": true,
+    "states": 36,
+    "years": "2018-2022",
+    "periods": 20,
+    "issues": [
+      "none"
+    ]
+  },
+  "map_user": {
+    "raw_rows": 14640,
+    "clean_rows": 14640,
+    "raw_nulls": 0,
+    "raw_duplicates": 0,
+    "index_column_removed": true,
+    "states": 36,
+    "years": "2018-2022",
+    "periods": 20,
+    "issues": [
+      "none"
+    ]
+  },
+  "top_transaction": {
+    "raw_rows": 5920,
+    "clean_rows": 5920,
+    "raw_nulls": 0,
+    "raw_duplicates": 0,
+    "index_column_removed": true,
+    "states": 36,
+    "years": "2018-2022",
+    "periods": 20,
+    "issues": [
+      "none"
+    ]
+  },
+  "top_user": {
+    "raw_rows": 5920,
+    "clean_rows": 5920,
+    "raw_nulls": 0,
+    "raw_duplicates": 0,
+    "index_column_removed": true,
+    "states": 36,
+    "years": "2018-2022",
+    "periods": 20,
+    "issues": [
+      "none"
+    ]
+  },
+  "_reconciliation": {
+    "aggregated_vs_map_amount_diff_pct": 0.0,
+    "states_match_map_user": true,
+    "periods_complete": true
+  }
+}
